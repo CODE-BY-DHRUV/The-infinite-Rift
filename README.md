@@ -7,7 +7,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 297**
+**Total solved: 298**
 
 ## Codeforces
 
@@ -46,7 +46,7 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved: 191**
+**Solved: 192**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -57,7 +57,7 @@ Solutions organized by difficulty rating.
 | [900](./codechef/900) | 2 |
 | [1000](./codechef/1000) | 1 |
 | [1100](./codechef/1100) | 6 |
-| [1200](./codechef/1200) | 1 |
+| [1200](./codechef/1200) | 2 |
 | [1300](./codechef/1300) | 3 |
 | [1400](./codechef/1400) | 1 |
 | [1600](./codechef/1600) | 1 |
