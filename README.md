@@ -7,7 +7,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 306**
+**Total solved: 307**
 
 ## Codeforces
 
@@ -69,13 +69,13 @@ Solutions organized by difficulty rating.
 
 Solutions organized by difficulty level.
 
-**Solved: 109**
+**Solved: 110**
 
 | Difficulty | Solved |
 | --- | --- |
 | [Basic](./geeksforgeeks/Basic) | 1 |
 | [Easy](./geeksforgeeks/Easy) | 26 |
-| [Medium](./geeksforgeeks/Medium) | 67 |
+| [Medium](./geeksforgeeks/Medium) | 68 |
 | [Hard](./geeksforgeeks/Hard) | 15 |
 
 
